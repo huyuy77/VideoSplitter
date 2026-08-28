@@ -1,0 +1,8 @@
+build-wsl/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+resources/app-ico-16.png
+resources/app-ico-32.png
+resources/app-ico-256.png

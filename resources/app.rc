@@ -1,0 +1,22 @@
+1 VERSIONINFO
+ FILEVERSION 0,1,0,0
+ PRODUCTVERSION 0,1,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Video Splitter"
+      VALUE "FileVersion", "0.1.0"
+      VALUE "ProductName", "Video Splitter"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
+
+1 ICON "app.ico"
+FFMPEG_BIN RCDATA "../ffmpeg-mini/ffmpeg.exe"
+FFPROBE_BIN RCDATA "../ffmpeg-mini/ffprobe.exe"
